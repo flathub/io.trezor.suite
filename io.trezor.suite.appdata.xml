@@ -88,6 +88,38 @@
 
   
 <releases>
+<release version="26.12.1" date="2026-12-16">
+  <url type="details">https://trezor.io/other/product-updates/trezor-suite-updates/trezor-suite-update-december-2026</url>
+  <description>
+    <p><em>New features</em></p>
+    <ul>
+      <li>New Earn dashboard and vault details make it easy to explore all your Earn positions in one place, with dedicated vault pages showing position details and potential rewards.</li>
+      <li>Festive designs added to the homescreen gallery, to help get you in the Christmas spirit.</li>
+      <li>Blockaid transaction simulation for Arc, helping you review potential outcomes and security risks before signing transactions.</li>
+      <li>MEV Protection for Solana, protecting your transactions against front-running and sandwich attacks, powered by Blink Labs.</li>
+    </ul>
+    <p><em>Improvements</em></p>
+    <ul>
+      <li>Updated Refer-A-Friend program with a simpler referral experience, replacing the old integration.</li>
+      <li>Custom backends can now be saved, so you don’t have to enter them when switching server.</li>
+      <li>Simplified account overview lets you view your balances, tokens, and staking information in a cleaner layout, with fewer tabs and a more streamlined account sidebar.</li>
+      <li>Trade limits are now clickable, so you can automatically fill in the amount instead of entering it manually.</li>
+      <li>A redesigned token approval flow makes it easier to review and manage token allowances when swapping crypto, including increasing or resetting existing approvals.</li>
+      <li>Reduced unnecessary warnings when sending funds to your own addresses, while retaining security checks for unfamiliar recipients.</li>
+      <li>Improved Solana compatibility with updated transaction handling to align with Solana’s latest network finality changes.</li>
+    </ul>
+    <p><em>Bug fixes</em></p>
+    <ul>
+      <li>Fixed an issue where native coins appeared unnecessarily alongside matching tokens when searching for assets to send.</li>
+      <li>Updated Zcash signing compatibility and corrected transaction time estimates following the NU7 network upgrade.</li>
+      <li>Corrected an issue where very small transaction amounts could incorrectly appear as negative fiat values in transaction simulations.</li>
+      <li>Fixed an issue that allowed transactions to proceed with invalid custom fees.</li>
+      <li>Improved Bluetooth connectivity on Linux since Suite no longer scans and connects at the same time.</li>
+      <li>Resolved an issue where a PIN prompt could remain open and prevent users from entering their passphrase when accessing a hidden wallet.</li>
+      <li>Minor bugs have been resolved, along with general usability enhancements for a more reliable and seamless experience.</li>
+    </ul>
+  </description>
+</release>
 <release version="26.11.2" date="2026-11-19">
   <url type="details">https://trezor.io/other/product-updates/trezor-suite-updates/trezor-suite-update-november-2026</url>
   <description>
